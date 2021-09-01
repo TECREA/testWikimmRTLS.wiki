@@ -1,5 +1,3 @@
-# mmRTLS Navigation Device
-
 FreeRTOS based implementation of a Navigation device to run in ESP based devices.
 By setting the device family on the IDF, the build options will change to manage the available modes.
 
