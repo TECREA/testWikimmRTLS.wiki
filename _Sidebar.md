@@ -1,2 +1,2 @@
-* barra lateral
+* [home](home.md)
 * dos
