@@ -14,7 +14,7 @@ Esp32
        cd ~/esp
        git clone --recursive https://github.com/espressif/esp-idf.git
     ```
-3. Get your IDF Paths:
+3. Set up the tools:
    1. [Linux and Mac OS](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#id3)
       ```
         cd ~/esp/esp-idf
@@ -24,6 +24,17 @@ Esp32
       ```
         cd %userprofile%\esp\esp-idf
         install.bat esp32
+      ```
+
+4. Set up the environment variables:
+   1. [Linux and Mac OS](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#get-started-export)
+      ```
+        cd ~/esp/esp-idf
+        ./install.sh esp32
+      ```
+   2. [Windows](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#id2)
+      ```
+        %userprofile%\esp\esp-idf\export.bat
       ```
 
 - Configure
