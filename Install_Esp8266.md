@@ -1,18 +1,52 @@
-# Setup
+
+--------------------------------------------------------------------------------
+
+# [Setup](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/)
+
 1. Configure properly your toolchain
-    https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/macos-setup.html    
-2. Download the toolchain:
-    Mac: https://dl.espressif.com/dl/xtensa-lx106-elf-gcc8_4_0-esp-2020r3-macos.tar.gz
-    Win: tbd
-    Place it e.g: $HOME/esp/p/xtensa-lx106-elf
-3. Download the ESP SDK:
-    https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/
-    Place it e.g: $HOME/esp/IDF
-4. Get your IDF Paths:
+   1. [Linux](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/linux-setup.html)
+   2. [Windows](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/windows-setup.html)
+   3. [Mac OS](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/macos-setup.html)
+2. Download the [ESPSDK](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/index.html#get-esp8266-rtos-sdk)
     ```
-    export IDF_PATH=$HOME/esp/esp-idf
-    export IDF_TOOL_PATH=$HOME/esp/xtensa-lx106-elf/bin:$IDF_PATH/tools
+       mkdir -p ~/esp
+       cd ~/esp
+       git clone --recursive https://github.com/espressif/ESP8266_RTOS_SDK.git
     ```
+3. Set up the tools:
+   1. [Linux and Mac OS](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#id3)
+      ```
+        cd ~/esp/esp-idf
+        ./install.sh esp32
+      ```
+   2. [Windows](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#id2)
+      ```
+        cd %userprofile%\esp\esp-idf
+        install.bat esp32
+      ```
+
+4. Set up the environment variables:
+   1. [Linux and Mac OS](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#get-started-export)
+      ```
+        . $HOME/esp/esp-idf/export.sh
+      ```
+   2. [Windows](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#id6)
+      ```
+        %userprofile%\esp\esp-idf\export.bat
+      ```
+# Configure
+  `idf.py menuconfig` 
+
+# Build
+  `idf.py build`
+   Remember set up the environment variables runing `get_idf`  to set up or refresh the esp-idf environment in any terminal session
+   ```
+     alias get_idf='. $HOME/esp/esp-idf/export.sh'
+   ```
+
+# Flash
+  `idf.py flash`
+   Remember to set your desired desired bitrate on the MONITOR_BAUD, if not defaults to 74880
     
 5. Get requirements:
     `python -m pip install --user -r $IDF_PATH/requirements.txt`
