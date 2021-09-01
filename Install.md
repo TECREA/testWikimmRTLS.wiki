@@ -29,8 +29,7 @@ Esp32
 4. Set up the environment variables:
    1. [Linux and Mac OS](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#get-started-export)
       ```
-        cd ~/esp/esp-idf
-        ./install.sh esp32
+        . $HOME/esp/esp-idf/export.sh
       ```
    2. [Windows](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#id2)
       ```
