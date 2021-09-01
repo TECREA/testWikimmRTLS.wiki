@@ -4,7 +4,7 @@ Esp32
 # [Setup](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/)
 
 1. Configure properly your toolchain
-   1. [linux](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/linux-setup.html)
+   1. [Linux](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/linux-setup.html)
    2. [Windows](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/windows-setup.html)
    3. [Mac OS](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/macos-setup.html)
 2. Download the [ESPSDK](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#step-2-get-esp-idf)
@@ -14,6 +14,18 @@ Esp32
        cd ~/esp
        git clone --recursive https://github.com/espressif/esp-idf.git
     ```
+3. Get your IDF Paths:
+   1. [Linux and Mac OS](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#id3)
+      ```
+        cd ~/esp/esp-idf
+        ./install.sh esp32
+      ```
+   2. [Windows](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#id2)
+      ```
+        cd %userprofile%\esp\esp-idf
+        install.bat esp32
+      ```
+
 - Configure
   - ```idf.py menuconfig``` 
 
