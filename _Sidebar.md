@@ -1,4 +1,4 @@
 **Getting Started**
 
-* [Home](HOme)
-* [About](about)
+* [Home](Home)
+* [About](About)
