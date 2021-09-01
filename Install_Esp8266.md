@@ -30,7 +30,7 @@
    python3 ) python2 as interpreter
    ```
 
-4. Set up the tools:
+6. Set up the tools:
    1. [Linux and Mac OS](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#id3)
       ```
         cd ~/esp/esp-idf
@@ -42,7 +42,7 @@
         install.bat esp32
       ```
 
-4. Set up the environment variables:
+7. Set up the environment variables:
    1. [Linux and Mac OS](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#get-started-export)
       ```
         . $HOME/esp/ESP8266_RTOS_SDK/export.sh
