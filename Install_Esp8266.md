@@ -22,35 +22,45 @@
      export IDF_TOOL_PATH=$HOME/esp/xtensa-lx106-elf/bin:$IDF_PATH/tools
 
    ```
-5.    Configure toolchain 
-   ```
-   make menuconfig CONFIG_SDK_PYTHON=python3
-   xtensa-lx106-elf
-   xtensa-esp32-elf
-   python3 ) python2 as interpreter
-   ```
-
-6. Set up the tools:
+5. Set up the tools:
    1. Linux and Mac OS
       ```
         . $HOME/esp/ESP8266_RTOS_SDK/install.sh
       ```
+      in `~/.profile` paste
+      ```
+        export PATH="$PATH:$HOME/esp/xtensa-lx106-elf/bin"
+        alias get_lx106='export PATH="$PATH:$HOME/esp/xtensa-lx106-elf/bin"'
+      ```
+
    2. Windows
       ```
 
       ```
 
-7. Set up the environment variables:
+6. Set up the environment variables:
    1. [Linux and Mac OS](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#get-started-export)
       ```
         . $HOME/esp/ESP8266_RTOS_SDK/export.sh
       ```
-   2. [Windows](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#id6)
+   2. Windows
       ```
         
       ```
-# Configure
+7. install `cmake`
+   `sudo apt install cmake`
 
+# Configure 
+    ```
+      make menuconfig CONFIG_SDK_PYTHON=python3
+      xtensa-lx106-elf
+      xtensa-esp32-elf
+      python3 ) python2 as interpreter
+    ```
+    ```
+      sudo usermod -a -G dialout $USER 
+      sudo chmod -R 777 /dev/ttyUSBx
+    ```
 
 # Build
   `idf.py build`
@@ -62,6 +72,3 @@
 # Flash
   `idf.py flash`
    Remember to set your desired desired bitrate on the MONITOR_BAUD, if not defaults to 74880
-    
-5. Get requirements:
-    `python -m pip install --user -r $IDF_PATH/requirements.txt`
