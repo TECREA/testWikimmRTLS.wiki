@@ -2,7 +2,7 @@
 
 * [Home](Home)
 * [Navigation Device](navDev)
-  * [Install](Install)
+  * [Install Esp32](Install Esp32)
   * [Start](Start)
 * [Control Server](ctrlSrv)
 * [Beacon](beacon)
