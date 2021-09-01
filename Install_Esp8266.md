@@ -13,7 +13,24 @@
        cd ~/esp
        git clone --recursive https://github.com/espressif/ESP8266_RTOS_SDK.git
     ```
-3. Set up the tools:
+3. Get requirements:
+    `python -m pip install --user -r $IDF_PATH/requirements.txt`
+
+4. Get your IDF Paths
+   ```
+     export IDF_PATH=$HOME/esp/ESP8266_RTOS_SDK
+     export IDF_TOOL_PATH=$HOME/esp/xtensa-lx106-elf/bin:$IDF_PATH/tools
+
+   ```
+5.    Configure toolchain 
+   ```
+   make menuconfig CONFIG_SDK_PYTHON=python3
+   xtensa-lx106-elf
+   xtensa-esp32-elf
+   python3 ) python2 as interpreter
+   ```
+
+4. Set up the tools:
    1. [Linux and Mac OS](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#id3)
       ```
         cd ~/esp/esp-idf
@@ -28,20 +45,20 @@
 4. Set up the environment variables:
    1. [Linux and Mac OS](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#get-started-export)
       ```
-        . $HOME/esp/esp-idf/export.sh
+        . $HOME/esp/ESP8266_RTOS_SDK/export.sh
       ```
    2. [Windows](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#id6)
       ```
-        %userprofile%\esp\esp-idf\export.bat
+        
       ```
 # Configure
-  `idf.py menuconfig` 
+
 
 # Build
   `idf.py build`
    Remember set up the environment variables runing `get_idf`  to set up or refresh the esp-idf environment in any terminal session
    ```
-     alias get_idf='. $HOME/esp/esp-idf/export.sh'
+     alias get_idf='.  $HOME/esp/ESP8266_RTOS_SDK/export.sh'
    ```
 
 # Flash
