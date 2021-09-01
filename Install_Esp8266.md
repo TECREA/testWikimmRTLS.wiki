@@ -31,15 +31,13 @@
    ```
 
 6. Set up the tools:
-   1. [Linux and Mac OS](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#id3)
+   1. Linux and Mac OS
       ```
-        cd ~/esp/esp-idf
-        ./install.sh esp32
+        . $HOME/esp/ESP8266_RTOS_SDK/install.sh
       ```
-   2. [Windows](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#id2)
+   2. Windows
       ```
-        cd %userprofile%\esp\esp-idf
-        install.bat esp32
+
       ```
 
 7. Set up the environment variables:
