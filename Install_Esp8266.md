@@ -51,16 +51,18 @@
    `sudo apt install cmake`
 
 # Configure 
-    ```
+
+    
       make menuconfig CONFIG_SDK_PYTHON=python3
       xtensa-lx106-elf
       xtensa-esp32-elf
       python3 ) python2 as interpreter
-    ```
-    ```
+    
+--------------------------------------------------------------------------------
+    
       sudo usermod -a -G dialout $USER 
       sudo chmod -R 777 /dev/ttyUSBx
-    ```
+    
 
 # Build
   `idf.py build`
