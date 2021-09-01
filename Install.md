@@ -35,8 +35,15 @@ Esp32
         %userprofile%\esp\esp-idf\export.bat
       ```
 # Configure
-  ```idf.py menuconfig``` 
+  `idf.py menuconfig` 
 
-   Remember to set your desired desired bitrate on the MONITOR_BAUD, if not defaults to 74880
+# Build
+  `idf.py build`
+   Remember set up the environment variables runing `get_idf`  to set up or refresh the esp-idf environment in any terminal session
+   ```
+     alias get_idf='. $HOME/esp/esp-idf/export.sh'
+   ```
+
 # Flash
   `idf.py flash`
+   Remember to set your desired desired bitrate on the MONITOR_BAUD, if not defaults to 74880
