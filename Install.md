@@ -31,7 +31,7 @@ Esp32
       ```
         . $HOME/esp/esp-idf/export.sh
       ```
-   2. [Windows](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#id2)
+   2. [Windows](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#id6)
       ```
         %userprofile%\esp\esp-idf\export.bat
       ```
