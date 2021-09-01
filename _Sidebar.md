@@ -1,2 +1,2 @@
-* [home](home.md)
+* [home](Home)
 * dos
