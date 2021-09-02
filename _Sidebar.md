@@ -1,7 +1,7 @@
 **Getting Started**
 
 * [Home](Home)
-* [Navigation Device](Navigation\ Device)
+* [Navigation Device](Navigation device)
   * [Install Esp32](Install_Esp32)
   * [Install Esp8266](Install_Esp8266)
   * [MQTT configuration topics](Mqtt)
