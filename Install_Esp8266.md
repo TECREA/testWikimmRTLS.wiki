@@ -61,14 +61,15 @@
     
 
 # Build
-      In order to build a project, first set up the environment variables by running `get_idf` command. Then, run the command `idf.py build` 
+      In order to build a project, first set up the environment variables by running **get_idf **command. Then, run the command **idf.py build **
 
 
 # Flash
       Before you flash the device, you need to give permissions to the USB port by running:
-      ```
-        sudo usermod -a -G dialout $USER 
-        sudo chmod -R 777 /dev/ttyUSBx
-      ```
-      Then you can flash the device by running ```idf.py flash``` command.
-     `NOTE:` Remember to set your desired bitrate on the MONITOR_BAUD, if not defaults to 74880
+ 
+       ` sudo usermod -a -G dialout $USER `
+       `sudo chmod -R 777 /dev/ttyUSBx`
+    
+      Then you can flash the device by running **idf.py flash** command.
+      
+     **NOTE:** Remember to set your desired bitrate on the MONITOR_BAUD, if not defaults to 74880
