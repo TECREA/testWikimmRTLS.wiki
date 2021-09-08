@@ -13,24 +13,33 @@
        cd ~/esp
        git clone --recursive https://github.com/espressif/ESP8266_RTOS_SDK.git
     ```
-3. Get requirements:
-    `python -m pip install --user -r $IDF_PATH/requirements.txt`
 
-4. Get your IDF Paths
+3. Define IDF_PATH in `~/.profile` by adding the following lines to the end of the file:
    ```
      export IDF_PATH=$HOME/esp/ESP8266_RTOS_SDK
      export IDF_TOOL_PATH=$HOME/esp/xtensa-lx106-elf/bin:$IDF_PATH/tools
 
    ```
-5. Set up the tools:
+4. Set up the environment variables by creating an aliias in `~/.bashrc` file by adding the following line to the end of the file:
+   ```
+     alias get_idf='. $HOME/esp/ESP8266_RTOS_SDK/export.sh'
+
+   ```
+3. Get python requirements:
+   ```
+    sudo apt-get install pip
+    python3 -m pip install --user -r $IDF_PATH/requirements.txt
+   ```
+
+4. Set up the tools:
    1. Linux and Mac OS
       ```
         . $HOME/esp/ESP8266_RTOS_SDK/install.sh
       ```
-      in `~/.profile` paste
+      install `cmake` 
+
       ```
-        export PATH="$PATH:$HOME/esp/xtensa-lx106-elf/bin"
-        alias get_lx106='export PATH="$PATH:$HOME/esp/xtensa-lx106-elf/bin"'
+        sudo apt install cmake
       ```
 
    2. Windows
@@ -38,17 +47,10 @@
 
       ```
 
-6. Set up the environment variables:
-   1. [Linux and Mac OS](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#get-started-export)
-      ```
-        . $HOME/esp/ESP8266_RTOS_SDK/export.sh
-      ```
-   2. Windows
-      ```
-        
-      ```
 7. install `cmake`
-   `sudo apt install cmake`
+   ```
+    sudo apt install cmake
+   ```
 
 # Configure 
 
