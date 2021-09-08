@@ -1,7 +1,7 @@
 
 --------------------------------------------------------------------------------
 
-# ESP8266 Toolchain Setup
+# ESP8266 Linux Toolchain Setup
 
 1. Download toolchain for linux from Espressif website:
 
