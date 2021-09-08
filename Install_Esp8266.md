@@ -61,7 +61,8 @@
     
 
 # Build
-      In order to build a project, first set up the environment variables by running **get_idf **command. Then, run the command **idf.py build **
+      In order to build a project, first set up the environment variables by running **get_idf **command. 
+      Run the command **idf.py build **
 
 
 # Flash
