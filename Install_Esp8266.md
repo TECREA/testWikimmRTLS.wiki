@@ -4,7 +4,7 @@
 # [Setup](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/)
 
 1. Configure properly your toolchain
-   1. [Linux](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/linux-setup.html)
+   1. [Linux](toolchain-setup)
    2. [Windows](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/windows-setup.html)
    3. [Mac OS](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/macos-setup.html)
 2. Download the [ESPSDK](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/index.html#get-esp8266-rtos-sdk)
