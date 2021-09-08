@@ -34,9 +34,13 @@
 4. Set up the tools:
    1. Linux and Mac OS
       ```
-        . $HOME/esp/ESP8266_RTOS_SDK/install.sh
+        ~/esp/ESP8266_RTOS_SDK/install.sh
       ```
-      install `cmake` 
+      `NOTE:` if you get this error `/usr/bin/env: <<python>>: No such file or directory`run the following command and try it again:
+      ```
+        sudo ln -s /usr/bin/python3 /usr/bin/python
+      ```
+      Install `cmake` by running the following command:
 
       ```
         sudo apt install cmake
@@ -47,32 +51,24 @@
 
       ```
 
-7. install `cmake`
-   ```
-    sudo apt install cmake
-   ```
-
 # Configure 
 
     
       make menuconfig CONFIG_SDK_PYTHON=python3
       xtensa-lx106-elf
       xtensa-esp32-elf
-      python3 ) python2 as interpreter
-    
---------------------------------------------------------------------------------
-    
-      sudo usermod -a -G dialout $USER 
-      sudo chmod -R 777 /dev/ttyUSBx
+      (python3 ) python2 as interpreter
     
 
 # Build
-  `idf.py build`
-   Remember set up the environment variables runing `get_idf`  to set up or refresh the esp-idf environment in any terminal session
-   ```
-     alias get_idf='.  $HOME/esp/ESP8266_RTOS_SDK/export.sh'
-   ```
+      In order to build a project, first set up the environment variables by running `get_idf` command. Then, run the command `idf.py build` 
+
 
 # Flash
-  `idf.py flash`
-   Remember to set your desired desired bitrate on the MONITOR_BAUD, if not defaults to 74880
+      Before you flash the device, you need to give permissions to the USB port by running:
+      ```
+        sudo usermod -a -G dialout $USER 
+        sudo chmod -R 777 /dev/ttyUSBx
+      ```
+      Then you can flash the device by running ```idf.py flash``` command.
+     `NOTE:` Remember to set your desired bitrate on the MONITOR_BAUD, if not defaults to 74880
